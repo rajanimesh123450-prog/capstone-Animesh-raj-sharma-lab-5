@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeekhoHub | Online courses for students and working people</title>
+  <meta name="description" content="SeekhoHub is an online learning platform with job-focused courses in web development, Python, design, data and more.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Project: Web Dev I - Lab Assignment 5 (Capstone) -->
+  <!-- Made by: Your Name | Roll No: XXXXX -->
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SeekhoHub home">
+        <img src="images/logo.svg" alt="" width="36" height="36">
+        <span>SeekhoHub</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="mainNav" class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#stories">Student stories</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-small">Join free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Learn the skills your next job is asking for.</h1>
+          <p>Short, practical courses taught by people who work in the field. Watch at your own pace, build real projects, and get a certificate you can put on your CV.</p>
+
+          <form class="hero-search" action="#courses" role="search">
+            <label for="heroQuery" class="visually-hidden">Search for a course</label>
+            <input type="search" id="heroQuery" name="q" placeholder="Try &quot;Python&quot; or &quot;Figma&quot;">
+            <button type="submit" class="btn">Find a course</button>
+          </form>
+
+          <ul class="hero-points">
+            <li>40+ self-paced courses</li>
+            <li>Lifetime access</li>
+            <li>Doubt support in Hindi and English</li>
+          </ul>
+        </div>
+
+        <figure class="hero-art">
+          <img src="images/hero.svg" alt="Laptop showing a course video with a notebook and pencil beside it" width="520" height="420">
+        </figure>
+      </div>
+    </section>
+
+    <!-- NUMBERS -->
+    <section class="numbers" aria-label="SeekhoHub in numbers">
+      <div class="container">
+        <dl class="numbers-list">
+          <div><dt>Learners</dt><dd>18,500+</dd></div>
+          <div><dt>Courses</dt><dd>42</dd></div>
+          <div><dt>Instructors</dt><dd>27</dd></div>
+          <div><dt>Avg. rating</dt><dd>4.7 / 5</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section" id="categories">
+      <div class="container">
+        <h2>Pick a track</h2>
+        <p class="section-intro">Not sure where to begin? Choose the area you are curious about and see the courses inside it.</p>
+
+        <ul class="category-grid">
+          <li><a href="#courses" data-cat="tech"><strong>Tech</strong><span>Web, Python, Data</span></a></li>
+          <li><a href="#courses" data-cat="design"><strong>Design</strong><span>UI, UX, Figma</span></a></li>
+          <li><a href="#courses" data-cat="business"><strong>Business</strong><span>Marketing, Sales</span></a></li>
+          <li><a href="#courses" data-cat="language"><strong>Language</strong><span>English, Interview prep</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="section section-tint" id="courses">
+      <div class="container">
+        <div class="courses-head">
+          <div>
+            <h2>Popular courses</h2>
+            <p class="section-intro">Every course ends with a project you can show to recruiters.</p>
+          </div>
+
+          <form class="filters" aria-label="Filter courses" onsubmit="return false">
+            <div class="field">
+              <label for="fLevel">Level</label>
+              <select id="fLevel">
+                <option value="all">All levels</option>
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fPrice">Price</label>
+              <select id="fPrice">
+                <option value="all">Any price</option>
+                <option value="free">Free</option>
+                <option value="paid">Paid</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fCat">Track</label>
+              <select id="fCat">
+                <option value="all">All tracks</option>
+                <option value="tech">Tech</option>
+                <option value="design">Design</option>
+                <option value="business">Business</option>
+                <option value="language">Language</option>
+              </select>
+            </div>
+          </form>
+        </div>
+
+        <div class="course-grid" id="courseGrid">
+
+          <article class="course" data-level="beginner" data-price="paid" data-cat="tech">
+            <img src="images/web-dev.svg" alt="Web development course cover with code brackets" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Beginner · 8 weeks</p>
+              <h3>Web Development from Scratch</h3>
+              <p>HTML, CSS and JavaScript. You finish by launching your own portfolio site.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.8 out of 5">★ 4.8</span>
+                <span class="price">₹1,499</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-level="beginner" data-price="free" data-cat="tech">
+            <img src="images/python.svg" alt="Python course cover with curly braces" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Beginner · 4 weeks</p>
+              <h3>Python for Absolute Beginners</h3>
+              <p>Variables, loops, functions and a few small programs you can run the same day.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.6 out of 5">★ 4.6</span>
+                <span class="price free">Free</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-level="beginner" data-price="paid" data-cat="design">
+            <img src="images/ui-design.svg" alt="UI design course cover with the letters Aa" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Beginner · 6 weeks</p>
+              <h3>UI Design with Figma</h3>
+              <p>Learn layout, colour and type, then design a full mobile app screen by screen.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.7 out of 5">★ 4.7</span>
+                <span class="price">₹1,199</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-level="intermediate" data-price="paid" data-cat="tech">
+            <img src="images/data.svg" alt="Data analysis course cover with a percent sign" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Intermediate · 10 weeks</p>
+              <h3>Data Analysis with Excel and SQL</h3>
+              <p>Clean messy data, write queries and build dashboards that managers actually read.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.5 out of 5">★ 4.5</span>
+                <span class="price">₹1,999</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-level="intermediate" data-price="paid" data-cat="business">
+            <img src="images/marketing.svg" alt="Digital marketing course cover with an at sign" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Intermediate · 6 weeks</p>
+              <h3>Digital Marketing Basics</h3>
+              <p>SEO, social media and simple ad campaigns, practised on a live small-business page.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.4 out of 5">★ 4.4</span>
+                <span class="price">₹999</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course" data-level="beginner" data-price="free" data-cat="language">
+            <img src="images/english.svg" alt="Spoken English course cover with the word Hi" width="400" height="240" loading="lazy">
+            <div class="course-body">
+              <p class="tag">Beginner · 5 weeks</p>
+              <h3>Spoken English for Interviews</h3>
+              <p>Practise common interview questions and build the confidence to answer in full sentences.</p>
+              <div class="course-foot">
+                <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9</span>
+                <span class="price free">Free</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty-msg" id="emptyMsg" hidden>No course matches these filters. Try changing the level or price.</p>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS + SIDE NOTE -->
+    <section class="section" id="stories">
+      <div class="container">
+        <h2>What students say</h2>
+
+        <div class="stories-layout">
+          <div class="stories">
+            <blockquote class="story">
+              <p>I had never written a line of code. After the web development course I built my own portfolio and got my first internship offer in two months.</p>
+              <footer><span class="avatar" aria-hidden="true">AS</span> Aman Sharma, B.Tech student, Gurugram</footer>
+            </blockquote>
+            <blockquote class="story">
+              <p>The doubt sessions in Hindi helped a lot. Nobody made me feel silly for asking basic questions.</p>
+              <footer><span class="avatar" aria-hidden="true">PK</span> Pooja Kumari, BCA graduate, Patna</footer>
+            </blockquote>
+            <blockquote class="story">
+              <p>I do the Figma course at night after work. Short lessons, so I never fall behind.</p>
+              <footer><span class="avatar" aria-hidden="true">RV</span> Rohit Verma, Junior designer, Pune</footer>
+            </blockquote>
+          </div>
+
+          <aside class="note" aria-label="How a course works">
+            <h3>How a course works</h3>
+            <ol>
+              <li>Pick a course and start the first lesson free.</li>
+              <li>Watch short videos and finish the small tasks.</li>
+              <li>Submit your final project for review.</li>
+              <li>Download your certificate.</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section section-tint" id="pricing">
+      <div class="container">
+        <h2>Simple pricing</h2>
+        <p class="section-intro">Start free. Upgrade only when you want more.</p>
+
+        <div class="billing-toggle" role="group" aria-label="Billing period">
+          <button type="button" class="on" id="btnMonthly" aria-pressed="true">Monthly</button>
+          <button type="button" id="btnYearly" aria-pressed="false">Yearly (save 25%)</button>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="plan-price"><span class="amt" data-month="0" data-year="0">₹0</span><small>/ month</small></p>
+            <ul>
+              <li>Free courses only</li>
+              <li>Community forum</li>
+              <li>Certificate on payment</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Start free</a>
+          </article>
+
+          <article class="plan featured">
+            <p class="badge">Most chosen</p>
+            <h3>Learner</h3>
+            <p class="plan-price"><span class="amt" data-month="399" data-year="299">₹399</span><small>/ month</small></p>
+            <ul>
+              <li>All 42 courses</li>
+              <li>Free certificates</li>
+              <li>Weekly live doubt class</li>
+              <li>Project feedback</li>
+            </ul>
+            <a href="#contact" class="btn">Choose Learner</a>
+          </article>
+
+          <article class="plan">
+            <h3>Career</h3>
+            <p class="plan-price"><span class="amt" data-month="799" data-year="599">₹799</span><small>/ month</small></p>
+            <ul>
+              <li>Everything in Learner</li>
+              <li>1-on-1 mentor call</li>
+              <li>CV and LinkedIn review</li>
+              <li>Mock interviews</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline">Choose Career</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ (details/summary, no JS needed) -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <h2>Questions people ask</h2>
+        <details>
+          <summary>Do I need a laptop?</summary>
+          <p>No. Lessons work on a phone too. For coding courses a laptop is easier, but not compulsory.</p>
+        </details>
+        <details>
+          <summary>Can I cancel my plan?</summary>
+          <p>Yes, any time from your account page. You keep access until the end of the period you paid for.</p>
+        </details>
+        <details>
+          <summary>Is the certificate valid?</summary>
+          <p>It shows the course name, hours and your project link, which recruiters can open and check.</p>
+        </details>
+        <details>
+          <summary>What if I get stuck?</summary>
+          <p>Post your doubt in the course forum. An instructor replies within 24 hours.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="section section-dark" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Talk to us</h2>
+          <p>Not sure which course fits you? Send a message and our team will reply within one working day.</p>
+          <ul class="contact-list">
+            <li>Email: <a href="mailto:hello@seekhohub.example">hello@seekhohub.example</a></li>
+            <li>Phone: <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li>Mon to Sat, 10 am to 6 pm</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" action="#" method="post">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="e.g. Riya Singh" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="interest">I want to learn</label>
+            <select id="interest" name="interest" required>
+              <option value="">Choose one</option>
+              <option>Web development</option>
+              <option>Python</option>
+              <option>UI design</option>
+              <option>Data analysis</option>
+              <option>Marketing</option>
+              <option>Spoken English</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="msg" rows="4" placeholder="Tell us a little about your goal" required></textarea>
+          </div>
+          <button type="submit" class="btn">Send message</button>
+          <p class="form-status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="brand brand-light">
+          <img src="images/logo.svg" alt="" width="32" height="32">
+          <span>SeekhoHub</span>
+        </a>
+        <p class="footer-line">Practical learning for everyone.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <ul class="social">
+        <li>
+          <a href="#" aria-label="SeekhoHub on Instagram">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="SeekhoHub on YouTube">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4"/><polygon points="10,9 10,15 15,12" fill="currentColor"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="SeekhoHub on LinkedIn">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="8" y1="11" x2="8" y2="17"/><circle cx="8" cy="8" r="1" fill="currentColor"/><path d="M12 17v-6m0 3c0-2 4-3 4 0v3"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> SeekhoHub. Student project by Your Name.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
